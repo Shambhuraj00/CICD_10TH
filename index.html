@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillSwap — Trade skills, not tuition</title>
+  <meta name="description" content="Students exchange skills directly. Teach what you know, learn what you need." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#" class="logo">Skill<span>Swap</span></a>
+      <nav>
+        <a href="#browse">Browse</a>
+        <a href="#how">How it works</a>
+        <a href="#post" class="btn btn-primary">Post a skill</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Trade skills, <span class="grad">not tuition.</span></h1>
+        <p>Students helping students. List a skill you can teach, find one you want to learn, and swap.</p>
+        <div class="search">
+          <input id="search" type="search" placeholder="Search skills (e.g. Python, Spanish, Guitar)" />
+          <button class="btn btn-primary" onclick="document.getElementById('browse').scrollIntoView({behavior:'smooth'})">Search</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="browse" class="section">
+      <div class="container">
+        <h2>Browse students</h2>
+        <div class="filters">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="teach">Teaching</button>
+          <button class="chip" data-filter="learn">Learning</button>
+        </div>
+        <div id="cards" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="how" class="section section-alt">
+      <div class="container">
+        <h2>How it works</h2>
+        <div class="steps">
+          <div class="step"><span>1</span><h3>Post your skill</h3><p>Share what you can teach and what you'd like to learn.</p></div>
+          <div class="step"><span>2</span><h3>Find a match</h3><p>Browse students with complementary skills.</p></div>
+          <div class="step"><span>3</span><h3>Swap & learn</h3><p>Connect, agree on a schedule, and start the exchange.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="post" class="section">
+      <div class="container narrow">
+        <h2>Post a skill</h2>
+        <form id="post-form" class="form">
+          <label>Your name<input name="name" required /></label>
+          <label>Skill you can teach<input name="teach" required placeholder="e.g. Calculus" /></label>
+          <label>Skill you want to learn<input name="learn" required placeholder="e.g. Photoshop" /></label>
+          <label>Short bio<textarea name="bio" rows="3" placeholder="Tell others about yourself"></textarea></label>
+          <button type="submit" class="btn btn-primary">Add my profile</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> SkillSwap — built for students.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
